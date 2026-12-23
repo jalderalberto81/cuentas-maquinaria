@@ -1,0 +1,8 @@
+datos/*
+!datos/.htaccess
+!datos/LEEME.txt
+fotos/*
+!fotos/LEEME.txt
+__pycache__/
+.DS_Store
+capturas/

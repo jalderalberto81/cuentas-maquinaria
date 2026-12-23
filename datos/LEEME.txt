@@ -1,0 +1,1 @@
+Aquí se guarda la base de datos. Esta carpeta necesita permiso de escritura y nunca se sube a GitHub.
